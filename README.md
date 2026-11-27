@@ -34,6 +34,8 @@ szóhozzáadás esetén: ellenőrizze h a backside hozzá van e már adva a db-b
 
 tanulás: buszon ,villamoson utazva lehessen hallgatni és kitalálni, majd kövi szóra menne automatikusan
 kiírja a magyar megfelelőt és megadni az angolt
+- kell egy pause gomb
+Itt lehetne esetleg h mekkora utat akarok megtenni és ahhoz képest ad szavakat, h 5 perc út akkor csak 20 szó, 1órás út akkor 300 szó stb
 
 - összekötni szavakat(random illetve az egy témakörből lévőeket)
 - memóriajáték a szavakkal
